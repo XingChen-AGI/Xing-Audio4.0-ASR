@@ -1,0 +1,11 @@
+._*
+.DS_Store
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.env
+.env.*
+pretrained_models/

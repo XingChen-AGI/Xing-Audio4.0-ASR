@@ -1,0 +1,8 @@
+# MeetEval builds Cython extensions and needs a C++ compiler when no wheel is
+# available for the target Python/platform.
+cn2an==0.5.24
+lhotse>=1.30,<2
+meeteval==0.4.3
+# Vendored official NOTSOFAR/CHiME-8 English normalizer.
+more-itertools>=10,<12
+regex>=2024.5.15

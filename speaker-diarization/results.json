@@ -1,0 +1,632 @@
+[
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "aishell4",
+    "DER": 19.636020629037603,
+    "WER": 14.67294737599566,
+    "cpWER": 36.81964363801416,
+    "tcpWER": 38.706070552809436,
+    "source": "mai-2-transcribe/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "alimeeting",
+    "DER": 19.347495510464256,
+    "WER": 23.740625239152063,
+    "cpWER": 28.400264023876943,
+    "tcpWER": 29.276038876559273,
+    "source": "mai-2-transcribe/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "ramc-test",
+    "DER": 7.2853742646594,
+    "WER": 11.50645348378307,
+    "cpWER": 14.996928546670649,
+    "tcpWER": 15.81438126516423,
+    "source": "mai-2-transcribe/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "ami-sdm-test",
+    "DER": 27.894022968407373,
+    "WER": 23.703579792572768,
+    "cpWER": 35.42544886807182,
+    "tcpWER": 38.25805732128917,
+    "source": "mai-2-transcribe/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "notsofar1-eval",
+    "DER": 20.07724570233458,
+    "WER": 24.293009894669645,
+    "cpWER": 29.64570699010533,
+    "tcpWER": 30.939993616342164,
+    "source": "mai-2-transcribe/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "mlc-slm-dev",
+    "DER": 12.497939000436032,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "mai-2-transcribe/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "callhome",
+    "DER": 18.462769506943133,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "mai-2-transcribe/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "InternalSet1",
+    "DER": 17.55,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "mai-2-transcribe/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "mai-2-transcribe",
+    "dataset": "InternalSet2",
+    "DER": 8.975942841891005,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "mai-2-transcribe/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "aishell4",
+    "DER": 18.395864625174767,
+    "WER": 15.763399553855606,
+    "cpWER": 32.91006813942289,
+    "tcpWER": 35.25426355730963,
+    "source": "elevenlab-scribe-v2/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "alimeeting",
+    "DER": 22.490259612786403,
+    "WER": 25.517046759011247,
+    "cpWER": 33.20100252544578,
+    "tcpWER": 34.940116323563174,
+    "source": "elevenlab-scribe-v2/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "ramc-test",
+    "DER": 8.905070491889697,
+    "WER": 12.21649113053505,
+    "cpWER": 18.465440144409783,
+    "tcpWER": 19.49669346895773,
+    "source": "elevenlab-scribe-v2/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "ami-sdm-test",
+    "DER": 28.808668855270565,
+    "WER": 22.477974796475966,
+    "cpWER": 35.819114531058325,
+    "tcpWER": 37.69599643135943,
+    "source": "elevenlab-scribe-v2/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "notsofar1-eval",
+    "DER": 22.41037466215078,
+    "WER": 24.282902436429406,
+    "cpWER": 33.63230130864986,
+    "tcpWER": 35.087243323757846,
+    "source": "elevenlab-scribe-v2/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "mlc-slm-dev",
+    "DER": 36.49532004538658,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "elevenlab-scribe-v2/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "callhome",
+    "DER": 33.14029270787427,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "elevenlab-scribe-v2/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "InternalSet1",
+    "DER": 20.9,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "elevenlab-scribe-v2/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "elevenlab-scribe-v2",
+    "dataset": "InternalSet2",
+    "DER": 12.723899766781749,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "elevenlab-scribe-v2/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "aishell4",
+    "DER": 13.353532596526213,
+    "WER": 13.576959907892771,
+    "cpWER": 24.36911529456047,
+    "tcpWER": 26.847264736326448,
+    "source": "doubao-seedasr-2.0/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "alimeeting",
+    "DER": 21.897703581433728,
+    "WER": 26.66688987525828,
+    "cpWER": 29.365481747914597,
+    "tcpWER": 31.026153669549245,
+    "source": "doubao-seedasr-2.0/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "ramc-test",
+    "DER": 17.749140301052694,
+    "WER": 10.25076099974948,
+    "cpWER": 27.69695908961437,
+    "tcpWER": 29.979100390194684,
+    "source": "doubao-seedasr-2.0/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "ami-sdm-test",
+    "DER": 44.509539080493525,
+    "WER": 42.77127244340359,
+    "cpWER": 53.111408497825366,
+    "tcpWER": 59.258391881342696,
+    "source": "doubao-seedasr-2.0/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "notsofar1-eval",
+    "DER": 34.469817597429106,
+    "WER": 38.79189275454836,
+    "cpWER": 57.81146930524523,
+    "tcpWER": 64.36801787424194,
+    "source": "doubao-seedasr-2.0/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "mlc-slm-dev",
+    "DER": 51.38681020239022,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "doubao-seedasr-2.0/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "callhome",
+    "DER": 55.86395127815093,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "doubao-seedasr-2.0/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "InternalSet1",
+    "DER": 31.26,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "doubao-seedasr-2.0/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "doubao-seedasr-2.0",
+    "dataset": "InternalSet2",
+    "DER": 22.474891021770798,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "doubao-seedasr-2.0/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "aishell4",
+    "DER": 11.5567799427463,
+    "WER": 16.221168056947064,
+    "cpWER": 19.433296984927402,
+    "tcpWER": 20.089228878716256,
+    "source": "qwen-3.1-asr-flash-filetrans/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "alimeeting",
+    "DER": 20.276930863294083,
+    "WER": 26.765420524986606,
+    "cpWER": 31.973195836840894,
+    "tcpWER": 33.08286140659677,
+    "source": "qwen-3.1-asr-flash-filetrans/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "ramc-test",
+    "DER": 9.004869703035391,
+    "WER": 11.041445745093396,
+    "cpWER": 18.029259453727438,
+    "tcpWER": 19.27397020518681,
+    "source": "qwen-3.1-asr-flash-filetrans/results/ramc/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "ami-sdm-test",
+    "DER": 26.035874901728224,
+    "WER": 31.777629084420656,
+    "cpWER": 36.440281030444964,
+    "tcpWER": 37.59005241440839,
+    "source": "qwen-3.1-asr-flash-filetrans/results/ami/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "notsofar1-eval",
+    "DER": 22.42318211152424,
+    "WER": 27.738589211618258,
+    "cpWER": 42.72050218108309,
+    "tcpWER": 45.00851154378125,
+    "source": "qwen-3.1-asr-flash-filetrans/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "mlc-slm-dev",
+    "DER": 14.472224205182457,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "qwen-3.1-asr-flash-filetrans/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "callhome",
+    "DER": 25.864942495730258,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "qwen-3.1-asr-flash-filetrans/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "InternalSet1",
+    "DER": 22.8,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "qwen-3.1-asr-flash-filetrans/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "qwen-3.1-asr-flash-filetrans",
+    "dataset": "InternalSet2",
+    "DER": 13.265863955412517,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "qwen-3.1-asr-flash-filetrans/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "aishell4",
+    "DER": 12.903591349825572,
+    "WER": 18.839360341859525,
+    "cpWER": 23.40652832131253,
+    "tcpWER": 23.87370681781699,
+    "source": "vibevoice-asr-7b/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "alimeeting",
+    "DER": 27.497208035974957,
+    "WER": 34.03755643988674,
+    "cpWER": 37.39285987602357,
+    "tcpWER": 37.6004438662279,
+    "source": "vibevoice-asr-7b/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "ramc-test",
+    "DER": 13.287420497850624,
+    "WER": 14.583397679422635,
+    "cpWER": 17.60714910790582,
+    "tcpWER": 18.497012625560668,
+    "source": "vibevoice-asr-7b/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "ami-sdm-test",
+    "DER": 35.33459208102748,
+    "WER": 29.783651165384185,
+    "cpWER": 42.680941228950594,
+    "tcpWER": 43.6177093788335,
+    "source": "vibevoice-asr-7b/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "notsofar1-eval",
+    "DER": 19.406122030595874,
+    "WER": 30.751143738695607,
+    "cpWER": 36.67411426747526,
+    "tcpWER": 37.863602510905416,
+    "source": "vibevoice-asr-7b/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "mlc-slm-dev",
+    "DER": 14.36010585998955,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "vibevoice-asr-7b/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "callhome",
+    "DER": 18.993415562227902,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "vibevoice-asr-7b/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "InternalSet1",
+    "DER": 25.15,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "vibevoice-asr-7b/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "vibevoice-asr-7b",
+    "dataset": "InternalSet2",
+    "DER": 16.4054432254107,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "vibevoice-asr-7b/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "aishell4",
+    "DER": 4.091936142527853,
+    "WER": 13.965537282947432,
+    "cpWER": 13.591351662524426,
+    "tcpWER": 13.868116174671618,
+    "source": "moss-transcribe-diarize-0.9b/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "alimeeting",
+    "DER": 7.015355317514022,
+    "WER": 20.685696793449146,
+    "cpWER": 17.044845794750135,
+    "tcpWER": 17.24190709420678,
+    "source": "moss-transcribe-diarize-0.9b/results/alimeeting/zh-norm/",
+    "status": "norm 原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "ramc-test",
+    "DER": 6.227968049600965,
+    "WER": 10.241838342032924,
+    "cpWER": 13.504099274862472,
+    "tcpWER": 14.307481648495331,
+    "source": "moss-transcribe-diarize-0.9b/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "ami-sdm-test",
+    "DER": 23.344584424101768,
+    "WER": 30.0557600089216,
+    "cpWER": 31.695104271216685,
+    "tcpWER": 32.644139623062344,
+    "source": "moss-transcribe-diarize-0.9b/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "notsofar1-eval",
+    "DER": 13.757212002594613,
+    "WER": 25.561761889562717,
+    "cpWER": 27.60400042557719,
+    "tcpWER": 28.338653048196615,
+    "source": "moss-transcribe-diarize-0.9b/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "mlc-slm-dev",
+    "DER": 9.074143959298443,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-transcribe-diarize-0.9b/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "callhome",
+    "DER": 15.968702314101572,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-transcribe-diarize-0.9b/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "InternalSet1",
+    "DER": 15.39,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-transcribe-diarize-0.9b/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "moss-transcribe-diarize-0.9b",
+    "dataset": "InternalSet2",
+    "DER": 9.85115533745436,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-transcribe-diarize-0.9b/results/InternalSet2/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "aishell4",
+    "DER": 6.5682328774223215,
+    "WER": 13.706485699577659,
+    "cpWER": 17.86238161397993,
+    "tcpWER": 18.296901898051026,
+    "source": "moss-trans-diar-pro/results/aishell4/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "alimeeting",
+    "DER": 5.675743177769776,
+    "WER": 19.18382184127956,
+    "cpWER": 15.299514043009108,
+    "tcpWER": 15.49131399709191,
+    "source": "moss-trans-diar-pro/results/alimeeting/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "ramc-test",
+    "DER": 17.484460446355822,
+    "WER": 20.03308246937984,
+    "cpWER": 21.1587100582375,
+    "tcpWER": 21.243132127401825,
+    "source": "moss-trans-diar-pro/results/ramc-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "ami-sdm-test",
+    "DER": 13.273505437415952,
+    "WER": 21.51667224266756,
+    "cpWER": 21.26017620162819,
+    "tcpWER": 22.169064347050295,
+    "source": "moss-trans-diar-pro/results/ami-sdm-test/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "notsofar1-eval",
+    "DER": 16.662865991821636,
+    "WER": 25.863389722310888,
+    "cpWER": 27.923715288860517,
+    "tcpWER": 28.48068943504628,
+    "source": "moss-trans-diar-pro/results/notsofar1-eval/",
+    "status": "Plaza 子集"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "mlc-slm-dev",
+    "DER": 9.833134546327166,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-trans-diar-pro/results/mlc-slm-dev/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "callhome",
+    "DER": 18.12617219764268,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-trans-diar-pro/results/callhome/",
+    "status": "原始结果"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "InternalSet1",
+    "DER": 17.73,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-trans-diar-pro/results/InternalSet1/",
+    "status": "原始结果（DER 来自日志）"
+  },
+  {
+    "model": "moss-trans-diar-pro",
+    "dataset": "InternalSet2",
+    "DER": 19.606773467089983,
+    "WER": null,
+    "cpWER": null,
+    "tcpWER": null,
+    "source": "moss-trans-diar-pro/results/InternalSet2/",
+    "status": "原始结果"
+  }
+]

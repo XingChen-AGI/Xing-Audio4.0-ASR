@@ -1,0 +1,8 @@
+.env
+.api_key
+.venv/
+__pycache__/
+*.pyc
+results/
+*.hyp*.txt
+ContextASR_Speech_ZH_*.jsonl

@@ -1,0 +1,15 @@
+{
+  "_说明": {
+    "model_dir": "Qwen3-ASR-1.7B 模型目录（约 4.7GB），相对路径相对于本文件所在目录；bash run.sh --stage -1 下载到这里",
+    "device": "cuda:0 / cpu（多卡时每个进程只看到一张卡，保持 cuda:0）",
+    "language": "null = 自动识别语种与方言；或语种英文全称（Chinese、Cantonese…）",
+    "其余字段": "解码参数，已设好默认值"
+  },
+  "model_dir": "pretrained_models/Qwen3-ASR-1.7B",
+  "device": "cuda:0",
+  "dtype": "bfloat16",
+  "max_inference_batch_size": 256,
+  "max_new_tokens": 1024,
+  "batch_size": 64,
+  "language": null
+}

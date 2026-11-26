@@ -1,0 +1,17 @@
+{"cut_id": "EN2002a", "wer": 0.2994357695840441, "errors": 2282, "length": 7621, "insertions": 306, "deletions": 1141, "substitutions": 835, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "EN2002b", "wer": 0.31184036939313986, "errors": 1891, "length": 6064, "insertions": 384, "deletions": 833, "substitutions": 674, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "EN2002c", "wer": 0.2819867673096636, "errors": 3026, "length": 10731, "insertions": 711, "deletions": 1241, "substitutions": 1074, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "EN2002d", "wer": 0.30268199233716475, "errors": 2370, "length": 7830, "insertions": 402, "deletions": 1094, "substitutions": 874, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "ES2004a", "wer": 0.255893536121673, "errors": 673, "length": 2630, "insertions": 150, "deletions": 270, "substitutions": 253, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "ES2004b", "wer": 0.17706502636203866, "errors": 1209, "length": 6828, "insertions": 270, "deletions": 515, "substitutions": 424, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "ES2004c", "wer": 0.18946920238433154, "errors": 1335, "length": 7046, "insertions": 282, "deletions": 601, "substitutions": 452, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "ES2004d", "wer": 0.23029616442790096, "errors": 1423, "length": 6179, "insertions": 246, "deletions": 620, "substitutions": 557, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "IS1009a", "wer": 0.23909774436090225, "errors": 477, "length": 1995, "insertions": 133, "deletions": 201, "substitutions": 143, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "IS1009b", "wer": 0.16560405427497138, "errors": 1013, "length": 6117, "insertions": 231, "deletions": 466, "substitutions": 316, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "IS1009c", "wer": 0.13692853972481137, "errors": 617, "length": 4506, "insertions": 139, "deletions": 238, "substitutions": 240, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "IS1009d", "wer": 0.17051472145731836, "errors": 805, "length": 4721, "insertions": 178, "deletions": 337, "substitutions": 290, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "TS3003a", "wer": 0.20505728960885025, "errors": 519, "length": 2531, "insertions": 48, "deletions": 225, "substitutions": 246, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "TS3003b", "wer": 0.14332514332514332, "errors": 700, "length": 4884, "insertions": 132, "deletions": 270, "substitutions": 298, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "TS3003c", "wer": 0.13996118179857667, "errors": 649, "length": 4637, "insertions": 124, "deletions": 245, "substitutions": 280, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"cut_id": "TS3003d", "wer": 0.21813084112149533, "errors": 1167, "length": 5350, "insertions": 160, "deletions": 578, "substitutions": 429, "normalization": "kaldi-ami", "lang": "en", "language": "English"}
+{"scope": "overall", "cut_id": "__overall__", "wer": 0.22477974796475966, "errors": 20156, "length": 89670, "insertions": 3896, "deletions": 8875, "substitutions": 7385, "num_cuts": 16, "normalization": "kaldi-ami", "lang": "en"}

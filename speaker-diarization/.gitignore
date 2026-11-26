@@ -1,0 +1,5 @@
+raw.jsonl.zst
+cut_hyp.jsonl.gz
+cuts_hyp.jsonl.gz
+*.rttm
+/sources/

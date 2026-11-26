@@ -1,0 +1,9 @@
+# 先装 FireRedASR2S 仓库的 requirements.txt（torch、kaldi_native_fbank、kaldiio 等）
+numpy
+soundfile
+scipy
+kaldialign
+opencc
+# kaldiio 依赖 pkg_resources：setuptools 需 <81
+setuptools<81
+huggingface_hub

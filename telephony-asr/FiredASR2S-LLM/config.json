@@ -1,0 +1,22 @@
+{
+  "_说明": {
+    "asr_type": "aed / llm",
+    "repo": "FireRedASR2S 代码仓库目录（stage -1 自动 git clone）",
+    "model_dir": "模型目录（约 18.9GB，含 Qwen2-7B-Instruct），相对路径相对于本文件所在目录；bash run.sh --stage -1 下载到这里",
+    "其余字段": "解码参数，已设好默认值",
+    "batch_size": "LLM 固定 1"
+  },
+  "asr_type": "llm",
+  "repo": "pretrained_models/FireRedASR2S",
+  "model_dir": "pretrained_models/FireRedASR2-LLM",
+  "use_gpu": 1,
+  "use_half": 0,
+  "batch_size": 1,
+  "beam_size": 3,
+  "decode_max_len": 300,
+  "decode_min_len": 0,
+  "repetition_penalty": 3.0,
+  "llm_length_penalty": 1.0,
+  "temperature": 1.0,
+  "sort_wav_by_dur": 0
+}

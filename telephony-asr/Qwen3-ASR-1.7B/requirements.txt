@@ -1,0 +1,7 @@
+torch
+qwen-asr
+numpy
+soundfile
+kaldialign
+opencc
+huggingface_hub

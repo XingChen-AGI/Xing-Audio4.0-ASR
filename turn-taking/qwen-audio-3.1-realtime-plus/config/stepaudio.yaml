@@ -1,0 +1,105 @@
+# StepAudio-3-Realtime
+# This file contains only turn-taking evaluation configuration.
+# STEP_API_KEY is provided through the environment.
+
+models:
+  stepaudio3:
+    kind: stepfun_realtime
+    api_key: ${STEP_API_KEY}
+    url: wss://api.stepfun.com/v1/realtime?model=stepaudio-3-realtime-preview
+    model: stepaudio-3-realtime-preview
+    voice: jingdiannvsheng
+    input_rate: 24000
+    output_rate: 24000
+    max_response_output_tokens: 4096
+    observe_timeout_s: 8
+    turn_detection:
+      type: server_vad
+      prefix_padding_ms: 500
+      silence_duration_ms: 500
+      energy_awakeness_threshold: 2500
+    quota_fail_threshold: 10
+
+datasets:
+  ez_en:
+    path: datasets/data/SoulX-Duplug-Eval/Easy-Turn-Testset-en
+    lang: en
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  ez_zh:
+    path: datasets/data/Easy-Turn-Testset/testset
+    lang: zh
+    tasks:
+      complete: complete
+      incomplete: incomplete
+      backchannel: backchannel
+      wait: wait
+
+  inhouse_media:
+    path: datasets/data/inhouse/asr_test_199_zhongping
+    lang: zh
+    label: asr_test_199_274_label.jsonl
+    tasks:
+      complete: complete
+
+  inhouse_shanghai:
+    path: datasets/data/inhouse/asr_test_86_shanghaihua
+    lang: zh
+    label: asr_test_86_final_label.jsonl
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  inhouse_yue:
+    path: datasets/data/inhouse/asr_test_wsyue_short
+    lang: zh
+    label: datasets--ASLP-lab--WSYue-ASR-eval_final_label.jsonl
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  inhouse_noise:
+    path: datasets/data/inhouse/gsr_noise
+    lang: zh
+    label: gsr_noise_label.jsonl
+    tasks:
+      noise: noise
+
+asr:
+  engine: qwen3asr
+  python_exe: /path/to/venv/qwen3asr/bin/python
+  asr_model: /path/to/models/Qwen3-ASR-1.7B
+  aligner_model: /path/to/models/Qwen3-ForcedAligner-0.6B
+  aligner:
+    padding_s: 0.05
+    min_duration_s: 0.3
+  parakeet_fallback: nvidia/parakeet-tdt-0.6b-v2
+
+judge:
+  provider: vllm_local
+  base_url: http://xx.xxx.xx.xxx:9090/v1
+  api_key: YOUR_JUDGE_API_KEY
+  model: YOUR_JUDGE_MODEL
+  rewrite: {}          # Optional: model-name rewrite map
+  proxy:
+    host: 127.0.0.1
+    port: 8097
+  seed: 0
+
+ez_eval:
+  respond_latency_tol_s: 1.0
+  frame_ms: 100
+  frame_rms_threshold: 0.001
+  bc_duration_max_s: 1.0
+  bc_words_max: 3
+
+runtime:
+  results_root: results
+  chunk_ms: 100
+  tail_timeout_s: 10
+  handshake_timeout_s: 30
+  concurrency: 4
+  resume: true
+  rate_limit: 4

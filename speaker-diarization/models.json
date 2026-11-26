@@ -1,0 +1,23 @@
+{
+  "mai-2-transcribe": {
+    "source": "mai-2-transcribe"
+  },
+  "elevenlab-scribe-v2": {
+    "source": "elevenlabs-scribe-v2"
+  },
+  "doubao-seedasr-2.0": {
+    "source": "doubao-seedasr-2.0"
+  },
+  "qwen-3.1-asr-flash-filetrans": {
+    "source": "qwen-audio-3.1-asr-filetrans"
+  },
+  "vibevoice-asr-7b": {
+    "source": "opensourse/vibevoice-asr-7b"
+  },
+  "moss-transcribe-diarize-0.9b": {
+    "source": "opensourse/moss-trans-diar-0.9b/decode"
+  },
+  "moss-trans-diar-pro": {
+    "source": "moss-trans-diar-pro"
+  }
+}

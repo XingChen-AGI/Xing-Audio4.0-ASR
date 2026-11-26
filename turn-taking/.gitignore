@@ -1,0 +1,31 @@
+# Plan / review artifacts (kept locally, not published)
+PLAN.md
+
+# Credentials
+config/credentials.txt
+**/config/credentials.txt
+**/config/credentials_*.txt
+!**/config/credentials.example
+
+# Data / results / logs
+**/datasets/data/
+**/results/
+**/results.*/
+**/logs/
+dataset/
+data/
+*.wav
+*.pcm
+*.tar.gz
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

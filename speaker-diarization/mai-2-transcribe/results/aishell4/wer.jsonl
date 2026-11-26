@@ -1,0 +1,21 @@
+{"cut_id": "L_R003S01C02-0", "wer": 0.2214153988012909, "errors": 1921, "length": 8676, "insertions": 564, "deletions": 718, "substitutions": 639}
+{"cut_id": "L_R003S02C02-1", "wer": 0.12669922132770225, "errors": 960, "length": 7577, "insertions": 190, "deletions": 381, "substitutions": 389}
+{"cut_id": "L_R003S03C02-2", "wer": 0.195037053671682, "errors": 1737, "length": 8906, "insertions": 328, "deletions": 774, "substitutions": 635}
+{"cut_id": "L_R003S04C02-3", "wer": 0.17186302070023, "errors": 1345, "length": 7826, "insertions": 330, "deletions": 417, "substitutions": 598}
+{"cut_id": "L_R004S01C01-4", "wer": 0.16846986089644514, "errors": 1526, "length": 9058, "insertions": 267, "deletions": 524, "substitutions": 735}
+{"cut_id": "L_R004S02C01-5", "wer": 0.18034196198299743, "errors": 1888, "length": 10469, "insertions": 776, "deletions": 489, "substitutions": 623}
+{"cut_id": "L_R004S03C01-6", "wer": 0.1835831677803865, "errors": 2033, "length": 11074, "insertions": 513, "deletions": 666, "substitutions": 854}
+{"cut_id": "L_R004S06C01-7", "wer": 0.08074618736383442, "errors": 593, "length": 7344, "insertions": 168, "deletions": 159, "substitutions": 266}
+{"cut_id": "M_R003S01C01-8", "wer": 0.15896423594983744, "errors": 1369, "length": 8612, "insertions": 106, "deletions": 712, "substitutions": 551}
+{"cut_id": "M_R003S02C01-9", "wer": 0.19024134312696747, "errors": 1813, "length": 9530, "insertions": 298, "deletions": 867, "substitutions": 648}
+{"cut_id": "M_R003S04C01-10", "wer": 0.21760666441517507, "errors": 1933, "length": 8883, "insertions": 360, "deletions": 856, "substitutions": 717}
+{"cut_id": "M_R003S05C01-11", "wer": 0.22295736189876075, "errors": 2123, "length": 9522, "insertions": 400, "deletions": 933, "substitutions": 790}
+{"cut_id": "S_R003S01C01-12", "wer": 0.1076505016722408, "errors": 1030, "length": 9568, "insertions": 145, "deletions": 484, "substitutions": 401}
+{"cut_id": "S_R003S02C01-13", "wer": 0.1133553173948887, "errors": 1100, "length": 9704, "insertions": 129, "deletions": 549, "substitutions": 422}
+{"cut_id": "S_R003S03C01-14", "wer": 0.09489222118088098, "errors": 810, "length": 8536, "insertions": 124, "deletions": 381, "substitutions": 305}
+{"cut_id": "S_R003S04C01-15", "wer": 0.1713271578218336, "errors": 1979, "length": 11551, "insertions": 510, "deletions": 972, "substitutions": 497}
+{"cut_id": "S_R004S01C01-16", "wer": 0.08063916759568933, "errors": 651, "length": 8073, "insertions": 90, "deletions": 251, "substitutions": 310}
+{"cut_id": "S_R004S02C01-17", "wer": 0.06888196607822776, "errors": 597, "length": 8667, "insertions": 86, "deletions": 225, "substitutions": 286}
+{"cut_id": "S_R004S03C01-18", "wer": 0.062102102102102104, "errors": 517, "length": 8325, "insertions": 60, "deletions": 196, "substitutions": 261}
+{"cut_id": "S_R004S04C01-19", "wer": 0.06656770952272208, "errors": 583, "length": 8758, "insertions": 70, "deletions": 225, "substitutions": 288}
+{"scope": "overall", "cut_id": "__overall__", "wer": 0.1467294737599566, "errors": 26508, "length": 180659, "insertions": 5514, "deletions": 10779, "substitutions": 10215, "num_cuts": 20}

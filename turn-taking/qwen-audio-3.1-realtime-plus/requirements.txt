@@ -1,0 +1,14 @@
+# Core runtime
+websockets>=12
+PyYAML>=6
+
+# Optional: judge_proxy.py (OpenAI-compatible HTTP proxy)
+aiohttp>=3.9
+
+# Optional: ASR + ForcedAligner (run with the qwen3asr environment)
+# torch
+# torchaudio
+# qwen-asr
+
+# Optional: local VAD/timing experiments
+# silero-vad

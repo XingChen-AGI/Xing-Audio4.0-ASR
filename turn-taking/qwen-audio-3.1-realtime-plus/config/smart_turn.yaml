@@ -1,0 +1,112 @@
+# Qwen-Audio-3.1-Realtime-Plus / smart_turn
+# This file contains only turn-taking evaluation configuration.
+# Create config/credentials.txt from config/credentials.example before running.
+
+models:
+  qwen_audio_realtime:
+    kind: aliyun_realtime_ws
+    # Credential pool: one workspace_id<TAB or space>api_key per line
+    credentials_file: config/credentials.txt
+    url_template: wss://{workspace_id}.cn-beijing.maas.aliyuncs.com/api-ws/v1/realtime?model=qwen-audio-3.1-realtime-plus
+    model: qwen-audio-3.1-realtime-plus
+    voice: longanqian
+    input_rate: 16000
+    output_rate: 24000
+    # Switch to the next credential after quota_fail_threshold consecutive quota failures
+    quota_fail_threshold: 4
+    # Original smart_turn mode
+    turn_detection:
+      type: smart_turn
+      threshold: 0.5
+      silence_duration_ms: 800
+    # Observation window after input ends
+    observe_timeout_s: 8
+
+datasets:
+  # Easy-Turn English (complete / incomplete only)
+  ez_en:
+    path: datasets/data/SoulX-Duplug-Eval/Easy-Turn-Testset-en
+    lang: en
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  # Easy-Turn Chinese (complete / incomplete / backchannel / wait)
+  ez_zh:
+    path: datasets/data/Easy-Turn-Testset/testset
+    lang: zh
+    tasks:
+      complete: complete
+      incomplete: incomplete
+      backchannel: backchannel
+      wait: wait
+
+  # In-house data (not distributed with this repository)
+  inhouse_media:
+    path: datasets/data/inhouse/asr_test_199_zhongping
+    lang: zh
+    label: asr_test_199_274_label.jsonl
+    tasks:
+      complete: complete
+
+  inhouse_shanghai:
+    path: datasets/data/inhouse/asr_test_86_shanghaihua
+    lang: zh
+    label: asr_test_86_final_label.jsonl
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  inhouse_yue:
+    path: datasets/data/inhouse/asr_test_wsyue_short
+    lang: zh
+    label: datasets--ASLP-lab--WSYue-ASR-eval_final_label.jsonl
+    tasks:
+      complete: complete
+      incomplete: incomplete
+
+  inhouse_noise:
+    path: datasets/data/inhouse/gsr_noise
+    lang: zh
+    label: gsr_noise_label.jsonl
+    tasks:
+      noise: noise
+
+asr:
+  # Optional: Qwen3-ASR + ForcedAligner when --run-asr is set
+  engine: qwen3asr
+  python_exe: /path/to/venv/qwen3asr/bin/python
+  asr_model: /path/to/models/Qwen3-ASR-1.7B
+  aligner_model: /path/to/models/Qwen3-ForcedAligner-0.6B
+  aligner:
+    padding_s: 0.05
+    min_duration_s: 0.3
+  parakeet_fallback: nvidia/parakeet-tdt-0.6b-v2
+
+judge:
+  # Optional: LLM content judgment; use --llm-mode off if api_key is empty
+  provider: vllm_local
+  base_url: http://xx.xxx.xx.xxx:9090/v1
+  api_key: YOUR_JUDGE_API_KEY
+  model: YOUR_JUDGE_MODEL
+  rewrite: {}          # Optional: model-name rewrite map
+  proxy:
+    host: 127.0.0.1
+    port: 8097
+  seed: 0
+
+ez_eval:
+  respond_latency_tol_s: 1.0
+  frame_ms: 100
+  frame_rms_threshold: 0.001
+  bc_duration_max_s: 1.0
+  bc_words_max: 3
+
+runtime:
+  results_root: results
+  chunk_ms: 100
+  tail_timeout_s: 10
+  handshake_timeout_s: 30
+  concurrency: 4
+  resume: true
+  rate_limit: 4

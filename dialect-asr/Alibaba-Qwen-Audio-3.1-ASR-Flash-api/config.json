@@ -1,0 +1,11 @@
+{
+  "accounts": [
+    {
+      "name": "account_1",
+      "base_url": "https://dashscope.aliyuncs.com/api/v1",
+      "api_keys": [
+        "YOUR_DASHSCOPE_API_KEY"
+      ]
+    }
+  ]
+}

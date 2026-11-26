@@ -1,0 +1,6 @@
+{
+  "secret_id": "YOUR_SECRET_ID",
+  "secret_key": "YOUR_SECRET_KEY",
+  "app_id": "",
+  "engine": "Hy-ASR-3.0-preview"
+}

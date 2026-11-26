@@ -1,0 +1,64 @@
+model,dataset,DER,WER,cpWER,tcpWER,status,source
+mai-2-transcribe,aishell4,19.636020629037603,14.67294737599566,36.81964363801416,38.706070552809436,原始结果,mai-2-transcribe/results/aishell4/
+mai-2-transcribe,alimeeting,19.347495510464256,23.740625239152063,28.400264023876943,29.276038876559273,norm 原始结果,mai-2-transcribe/results/alimeeting/zh-norm/
+mai-2-transcribe,ramc-test,7.2853742646594,11.50645348378307,14.996928546670649,15.81438126516423,原始结果,mai-2-transcribe/results/ramc-test/
+mai-2-transcribe,ami-sdm-test,27.894022968407373,23.703579792572768,35.42544886807182,38.25805732128917,原始结果,mai-2-transcribe/results/ami-sdm-test/
+mai-2-transcribe,notsofar1-eval,20.07724570233458,24.293009894669645,29.64570699010533,30.939993616342164,Plaza 子集,mai-2-transcribe/results/notsofar1-eval/
+mai-2-transcribe,mlc-slm-dev,12.497939000436032,,,,原始结果,mai-2-transcribe/results/mlc-slm-dev/
+mai-2-transcribe,callhome,18.462769506943133,,,,原始结果,mai-2-transcribe/results/callhome/
+mai-2-transcribe,InternalSet1,17.55,,,,原始结果（DER 来自日志）,mai-2-transcribe/results/InternalSet1/
+mai-2-transcribe,InternalSet2,8.975942841891005,,,,原始结果,mai-2-transcribe/results/InternalSet2/
+elevenlab-scribe-v2,aishell4,18.395864625174767,15.763399553855606,32.91006813942289,35.25426355730963,原始结果,elevenlab-scribe-v2/results/aishell4/
+elevenlab-scribe-v2,alimeeting,22.490259612786403,25.517046759011247,33.20100252544578,34.940116323563174,norm 原始结果,elevenlab-scribe-v2/results/alimeeting/zh-norm/
+elevenlab-scribe-v2,ramc-test,8.905070491889697,12.21649113053505,18.465440144409783,19.49669346895773,原始结果,elevenlab-scribe-v2/results/ramc-test/
+elevenlab-scribe-v2,ami-sdm-test,28.808668855270565,22.477974796475966,35.819114531058325,37.69599643135943,原始结果,elevenlab-scribe-v2/results/ami-sdm-test/
+elevenlab-scribe-v2,notsofar1-eval,22.41037466215078,24.282902436429406,33.63230130864986,35.087243323757846,Plaza 子集,elevenlab-scribe-v2/results/notsofar1-eval/
+elevenlab-scribe-v2,mlc-slm-dev,36.49532004538658,,,,原始结果,elevenlab-scribe-v2/results/mlc-slm-dev/
+elevenlab-scribe-v2,callhome,33.14029270787427,,,,原始结果,elevenlab-scribe-v2/results/callhome/
+elevenlab-scribe-v2,InternalSet1,20.9,,,,原始结果（DER 来自日志）,elevenlab-scribe-v2/results/InternalSet1/
+elevenlab-scribe-v2,InternalSet2,12.723899766781749,,,,原始结果,elevenlab-scribe-v2/results/InternalSet2/
+doubao-seedasr-2.0,aishell4,13.353532596526213,13.576959907892771,24.36911529456047,26.847264736326448,原始结果,doubao-seedasr-2.0/results/aishell4/
+doubao-seedasr-2.0,alimeeting,21.897703581433728,26.66688987525828,29.365481747914597,31.026153669549245,norm 原始结果,doubao-seedasr-2.0/results/alimeeting/zh-norm/
+doubao-seedasr-2.0,ramc-test,17.749140301052694,10.25076099974948,27.69695908961437,29.979100390194684,原始结果,doubao-seedasr-2.0/results/ramc-test/
+doubao-seedasr-2.0,ami-sdm-test,44.509539080493525,42.77127244340359,53.111408497825366,59.258391881342696,原始结果,doubao-seedasr-2.0/results/ami-sdm-test/
+doubao-seedasr-2.0,notsofar1-eval,34.469817597429106,38.79189275454836,57.81146930524523,64.36801787424194,Plaza 子集,doubao-seedasr-2.0/results/notsofar1-eval/
+doubao-seedasr-2.0,mlc-slm-dev,51.38681020239022,,,,原始结果,doubao-seedasr-2.0/results/mlc-slm-dev/
+doubao-seedasr-2.0,callhome,55.86395127815093,,,,原始结果,doubao-seedasr-2.0/results/callhome/
+doubao-seedasr-2.0,InternalSet1,31.26,,,,原始结果（DER 来自日志）,doubao-seedasr-2.0/results/InternalSet1/
+doubao-seedasr-2.0,InternalSet2,22.474891021770798,,,,原始结果,doubao-seedasr-2.0/results/InternalSet2/
+qwen-3.1-asr-flash-filetrans,aishell4,11.5567799427463,16.221168056947064,19.433296984927402,20.089228878716256,原始结果,qwen-3.1-asr-flash-filetrans/results/aishell4/
+qwen-3.1-asr-flash-filetrans,alimeeting,20.276930863294083,26.765420524986606,31.973195836840894,33.08286140659677,norm 原始结果,qwen-3.1-asr-flash-filetrans/results/alimeeting/zh-norm/
+qwen-3.1-asr-flash-filetrans,ramc-test,9.004869703035391,11.041445745093396,18.029259453727438,19.27397020518681,原始结果,qwen-3.1-asr-flash-filetrans/results/ramc/
+qwen-3.1-asr-flash-filetrans,ami-sdm-test,26.035874901728224,31.777629084420656,36.440281030444964,37.59005241440839,原始结果,qwen-3.1-asr-flash-filetrans/results/ami/
+qwen-3.1-asr-flash-filetrans,notsofar1-eval,22.42318211152424,27.738589211618258,42.72050218108309,45.00851154378125,Plaza 子集,qwen-3.1-asr-flash-filetrans/results/notsofar1-eval/
+qwen-3.1-asr-flash-filetrans,mlc-slm-dev,14.472224205182457,,,,原始结果,qwen-3.1-asr-flash-filetrans/results/mlc-slm-dev/
+qwen-3.1-asr-flash-filetrans,callhome,25.864942495730258,,,,原始结果,qwen-3.1-asr-flash-filetrans/results/callhome/
+qwen-3.1-asr-flash-filetrans,InternalSet1,22.8,,,,原始结果（DER 来自日志）,qwen-3.1-asr-flash-filetrans/results/InternalSet1/
+qwen-3.1-asr-flash-filetrans,InternalSet2,13.265863955412517,,,,原始结果,qwen-3.1-asr-flash-filetrans/results/InternalSet2/
+vibevoice-asr-7b,aishell4,12.903591349825572,18.839360341859525,23.40652832131253,23.87370681781699,原始结果,vibevoice-asr-7b/results/aishell4/
+vibevoice-asr-7b,alimeeting,27.497208035974957,34.03755643988674,37.39285987602357,37.6004438662279,norm 原始结果,vibevoice-asr-7b/results/alimeeting/zh-norm/
+vibevoice-asr-7b,ramc-test,13.287420497850624,14.583397679422635,17.60714910790582,18.497012625560668,原始结果,vibevoice-asr-7b/results/ramc-test/
+vibevoice-asr-7b,ami-sdm-test,35.33459208102748,29.783651165384185,42.680941228950594,43.6177093788335,原始结果,vibevoice-asr-7b/results/ami-sdm-test/
+vibevoice-asr-7b,notsofar1-eval,19.406122030595874,30.751143738695607,36.67411426747526,37.863602510905416,Plaza 子集,vibevoice-asr-7b/results/notsofar1-eval/
+vibevoice-asr-7b,mlc-slm-dev,14.36010585998955,,,,原始结果,vibevoice-asr-7b/results/mlc-slm-dev/
+vibevoice-asr-7b,callhome,18.993415562227902,,,,原始结果,vibevoice-asr-7b/results/callhome/
+vibevoice-asr-7b,InternalSet1,25.15,,,,原始结果（DER 来自日志）,vibevoice-asr-7b/results/InternalSet1/
+vibevoice-asr-7b,InternalSet2,16.4054432254107,,,,原始结果,vibevoice-asr-7b/results/InternalSet2/
+moss-transcribe-diarize-0.9b,aishell4,4.091936142527853,13.965537282947432,13.591351662524426,13.868116174671618,原始结果,moss-transcribe-diarize-0.9b/results/aishell4/
+moss-transcribe-diarize-0.9b,alimeeting,7.015355317514022,20.685696793449146,17.044845794750135,17.24190709420678,norm 原始结果,moss-transcribe-diarize-0.9b/results/alimeeting/zh-norm/
+moss-transcribe-diarize-0.9b,ramc-test,6.227968049600965,10.241838342032924,13.504099274862472,14.307481648495331,原始结果,moss-transcribe-diarize-0.9b/results/ramc-test/
+moss-transcribe-diarize-0.9b,ami-sdm-test,23.344584424101768,30.0557600089216,31.695104271216685,32.644139623062344,原始结果,moss-transcribe-diarize-0.9b/results/ami-sdm-test/
+moss-transcribe-diarize-0.9b,notsofar1-eval,13.757212002594613,25.561761889562717,27.60400042557719,28.338653048196615,Plaza 子集,moss-transcribe-diarize-0.9b/results/notsofar1-eval/
+moss-transcribe-diarize-0.9b,mlc-slm-dev,9.074143959298443,,,,原始结果,moss-transcribe-diarize-0.9b/results/mlc-slm-dev/
+moss-transcribe-diarize-0.9b,callhome,15.968702314101572,,,,原始结果,moss-transcribe-diarize-0.9b/results/callhome/
+moss-transcribe-diarize-0.9b,InternalSet1,15.39,,,,原始结果（DER 来自日志）,moss-transcribe-diarize-0.9b/results/InternalSet1/
+moss-transcribe-diarize-0.9b,InternalSet2,9.85115533745436,,,,原始结果,moss-transcribe-diarize-0.9b/results/InternalSet2/
+moss-trans-diar-pro,aishell4,6.5682328774223215,13.706485699577659,17.86238161397993,18.296901898051026,原始结果,moss-trans-diar-pro/results/aishell4/
+moss-trans-diar-pro,alimeeting,5.675743177769776,19.18382184127956,15.299514043009108,15.49131399709191,原始结果,moss-trans-diar-pro/results/alimeeting/
+moss-trans-diar-pro,ramc-test,17.484460446355822,20.03308246937984,21.1587100582375,21.243132127401825,原始结果,moss-trans-diar-pro/results/ramc-test/
+moss-trans-diar-pro,ami-sdm-test,13.273505437415952,21.51667224266756,21.26017620162819,22.169064347050295,原始结果,moss-trans-diar-pro/results/ami-sdm-test/
+moss-trans-diar-pro,notsofar1-eval,16.662865991821636,25.863389722310888,27.923715288860517,28.48068943504628,Plaza 子集,moss-trans-diar-pro/results/notsofar1-eval/
+moss-trans-diar-pro,mlc-slm-dev,9.833134546327166,,,,原始结果,moss-trans-diar-pro/results/mlc-slm-dev/
+moss-trans-diar-pro,callhome,18.12617219764268,,,,原始结果,moss-trans-diar-pro/results/callhome/
+moss-trans-diar-pro,InternalSet1,17.73,,,,原始结果（DER 来自日志）,moss-trans-diar-pro/results/InternalSet1/
+moss-trans-diar-pro,InternalSet2,19.606773467089983,,,,原始结果,moss-trans-diar-pro/results/InternalSet2/

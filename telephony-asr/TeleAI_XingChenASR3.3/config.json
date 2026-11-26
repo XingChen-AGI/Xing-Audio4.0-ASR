@@ -1,0 +1,5 @@
+{
+  "api_key": "YOUR_API_KEY",
+  "url": "YOUR_ENDPOINT",
+  "model": "XingChenASR3.3"
+}

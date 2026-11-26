@@ -1,0 +1,5 @@
+{"audio_id": "TEST_MEETING_T0000000000_S00000", "reference": "好那咱们现在开会先请产品部汇报一下智能水杯项目的整体进展", "asr_hyp": ""}
+{"audio_id": "TEST_MEETING_T0000000001_S00000", "reference": "这个项目目前处在原型验证阶段第二个版本的样机下周应该能到", "asr_hyp": ""}
+{"audio_id": "TEST_MEETING_T0000000002_S00000", "reference": "嗯我想问一下电池续航的问题解决了吗之前说充满一次只能用三天", "asr_hyp": ""}
+{"audio_id": "TEST_MEETING_T0000000003_S00000", "reference": "续航这块儿现在能做到一个星期左右了温度控制模块的功耗降下来了", "asr_hyp": ""}
+{"audio_id": "TEST_MEETING_T0000000004_S00000", "reference": "好那市场部这边回去把上市推广方案做出来下周一咱们再碰一下散会", "asr_hyp": ""}

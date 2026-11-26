@@ -1,0 +1,21 @@
+{"cut_id": "L_R003S01C02-0", "dscore": 0.17727185784309882, "errors": 333.59909, "length": 1881.85025, "false_alarm": 64.03493, "missed_speech": 151.71158, "speaker_confusion": 117.85258}
+{"cut_id": "L_R003S02C02-1", "dscore": 0.14323091361453358, "errors": 256.85262, "length": 1793.27642, "false_alarm": 97.23468, "missed_speech": 107.22387, "speaker_confusion": 52.39407}
+{"cut_id": "L_R003S03C02-2", "dscore": 0.2722699603686208, "errors": 509.68633, "length": 1871.98885, "false_alarm": 35.00382, "missed_speech": 197.17435, "speaker_confusion": 277.50816}
+{"cut_id": "L_R003S04C02-3", "dscore": 0.1353712547927406, "errors": 231.06119999999999, "length": 1706.87049, "false_alarm": 103.08114, "missed_speech": 93.86702, "speaker_confusion": 34.11304}
+{"cut_id": "L_R004S01C01-4", "dscore": 0.11658816382513544, "errors": 198.35211, "length": 1701.30572, "false_alarm": 56.04106, "missed_speech": 48.36424, "speaker_confusion": 93.94681}
+{"cut_id": "L_R004S02C01-5", "dscore": 0.1047945188253731, "errors": 193.75872, "length": 1848.93945, "false_alarm": 15.59761, "missed_speech": 67.66142, "speaker_confusion": 110.49969}
+{"cut_id": "L_R004S03C01-6", "dscore": 0.13795200258783502, "errors": 253.45552, "length": 1837.27322, "false_alarm": 9.34993, "missed_speech": 87.97026, "speaker_confusion": 156.13533}
+{"cut_id": "L_R004S06C01-7", "dscore": 0.0644892459633342, "errors": 121.422, "length": 1882.82555, "false_alarm": 41.91021, "missed_speech": 74.15719, "speaker_confusion": 5.3546}
+{"cut_id": "M_R003S01C01-8", "dscore": 0.1308001838617973, "errors": 226.92109, "length": 1734.86828, "false_alarm": 60.07527, "missed_speech": 78.89371, "speaker_confusion": 87.95211}
+{"cut_id": "M_R003S02C01-9", "dscore": 0.17900662243815776, "errors": 364.41926, "length": 2035.78647, "false_alarm": 46.00425, "missed_speech": 188.7753, "speaker_confusion": 129.63971}
+{"cut_id": "M_R003S04C01-10", "dscore": 0.30811435484949057, "errors": 467.69296, "length": 1517.92006, "false_alarm": 169.12869, "missed_speech": 99.87161, "speaker_confusion": 198.69266}
+{"cut_id": "M_R003S05C01-11", "dscore": 0.25165065411009757, "errors": 463.4117, "length": 1841.48816, "false_alarm": 92.89542, "missed_speech": 106.49729, "speaker_confusion": 264.01899}
+{"cut_id": "S_R003S01C01-12", "dscore": 0.0731513152572925, "errors": 123.44784000000001, "length": 1687.56829, "false_alarm": 19.42209, "missed_speech": 53.20516, "speaker_confusion": 50.82059}
+{"cut_id": "S_R003S02C01-13", "dscore": 0.08149552624821697, "errors": 149.01648, "length": 1828.52344, "false_alarm": 27.47399, "missed_speech": 88.48069, "speaker_confusion": 33.0618}
+{"cut_id": "S_R003S03C01-14", "dscore": 0.0855750511977023, "errors": 141.24653999999998, "length": 1650.55747, "false_alarm": 39.75272, "missed_speech": 63.08117, "speaker_confusion": 38.41265}
+{"cut_id": "S_R003S04C01-15", "dscore": 0.16095305366686138, "errors": 312.3197, "length": 1940.43973, "false_alarm": 14.84104, "missed_speech": 194.69424, "speaker_confusion": 102.78442}
+{"cut_id": "S_R004S01C01-16", "dscore": 0.12106430525049959, "errors": 236.47083, "length": 1953.26632, "false_alarm": 100.72717, "missed_speech": 111.08675, "speaker_confusion": 24.65691}
+{"cut_id": "S_R004S02C01-17", "dscore": 0.08886217383069889, "errors": 168.94328000000002, "length": 1901.18329, "false_alarm": 77.9355, "missed_speech": 69.636, "speaker_confusion": 21.37178}
+{"cut_id": "S_R004S03C01-18", "dscore": 0.060520601618798124, "errors": 119.04642000000001, "length": 1967.0396, "false_alarm": 35.25025, "missed_speech": 83.79617, "speaker_confusion": 0.0}
+{"cut_id": "S_R004S04C01-19", "dscore": 0.07801523282936243, "errors": 144.08883, "length": 1846.932, "false_alarm": 69.92247, "missed_speech": 39.36081, "speaker_confusion": 34.80555}
+{"scope": "overall", "cut_id": "__overall__", "dscore": 0.1376674681714072, "errors": 5015.21252, "length": 36429.90306, "false_alarm": 1175.6822399999999, "missed_speech": 2005.5088299999998, "speaker_confusion": 1834.0214499999997, "num_cuts": 20}

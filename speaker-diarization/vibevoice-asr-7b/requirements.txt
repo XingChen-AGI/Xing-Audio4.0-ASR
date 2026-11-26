@@ -1,0 +1,6 @@
+vllm==0.26.0
+transformers==5.20.2
+numpy>=1.26
+lhotse>=1.29
+soundfile>=0.13
+soxr>=0.5

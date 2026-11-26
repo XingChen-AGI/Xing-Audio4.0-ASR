@@ -1,0 +1,1 @@
+{"key":"scenario_000_r0","target_text":"请确认薪易贷的风险敞口","error_text":"请确认新易贷的风险窗口","long_context":"当前对话讨论企业贷款产品薪易贷及其风险敞口。","domain_tag":"金融信贷","dialogue_history":[{"role":"user","text":"请介绍一下企业贷款。"},{"role":"assistant","text":"可以关注薪易贷产品。"}],"hotwords":["薪易贷","风险敞口"]}
